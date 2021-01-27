@@ -17,7 +17,7 @@ Créez un virtualenv avec cette version spécifique de Python :
 $ pipenv --python /usr/local/opt/python@3.8/bin/python3
 ```
 
-Configurez votre fichier `.env` comme spécifié plus haut, puis activez le virtualenv et installez les paquets :
+Configurez votre fichier `.env` comme spécifié dans le [README](https://github.com/MTES-MCT/acceslibre/blob/master/README.md), puis activez le virtualenv et installez les paquets :
 
 ```
 $ pipenv shell
@@ -47,5 +47,5 @@ $ pg_restore --clean --if-exists --no-owner --no-privileges --dbname $DATABASE_U
 Vous pouvez lancer le serveur de développement :
 
 ```
-$ ./run-dev.sh
+$ npm run start:both
 ```
