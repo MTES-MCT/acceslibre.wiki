@@ -44,7 +44,13 @@ Idéalement, récupérez un dump de la base de données de production via l'inte
 $ pg_restore --clean --if-exists --no-owner --no-privileges --dbname $DATABASE_URL 20201111163942_access4all_8677.pgsql
 ```
 
-Vous pouvez lancer le serveur de développement :
+Si vous préférez partir d'une base vierge, ne pas oublier d'appliquer les migrations initiales :
+
+```
+$ ./manage.py migrate
+```
+
+Vous pouvez maintenant lancer le serveur de développement :
 
 ```
 $ npm run start:both
