@@ -1,6 +1,9 @@
 # Workflow de développement
 
+Une fois le sprint planning effectué et les cartes positionnées dans le backlog de sprint [sur Trello](https://trello.com/b/dNS4qAzA/acceslibre-tech) :
+
+1. Prendre une carte dans la colonne *Sprint*
 1. Créer une PR
-2. Review
-3. Quand validée, la PR est mergée sur la branche `master`, qui est alors automatiquement déployée sur le serveur de recette ([recette-access4all.osc-fr1.scalingo.io](https://recette-access4all.osc-fr1.scalingo.io/))
-5. Une fois la recette effectuée et validée, on merge master dans la branche `production`, qui est à son tour automatiquement déployée en production ([acceslibre.beta.gouv.fr](http://acceslibre.beta.gouv.fr/))
+1. Review
+1. Quand validée, la PR est mergée sur la branche `master`, qui est alors automatiquement déployée sur le serveur de recette ([recette-access4all.osc-fr1.scalingo.io](https://recette-access4all.osc-fr1.scalingo.io/))
+1. Une fois la recette effectuée et validée, on merge master dans la branche `production`, qui est à son tour automatiquement déployée en production ([acceslibre.beta.gouv.fr](http://acceslibre.beta.gouv.fr/))
