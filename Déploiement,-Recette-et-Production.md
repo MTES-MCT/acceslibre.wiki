@@ -67,10 +67,20 @@ $ git remote add recette git@ssh.osc-fr1.scalingo.com:recette-access4all.git
 
 Un déploiement manuel depuis votre ligne de commande locale s'effectue alors de la façon suivante :
 
-
 ```
 $ git push recette master
 ```
+
+## Importation des données de production
+
+Pour que la recette soit simplifiée au maximum, l'environnement expose les données de production ; ainsi, chaque testeur retrouve son compte, ses ERP, la liste des communes, etc.
+
+Pour (ré)initialiser la base de données de recette avec les données de production, procédez comme suit 👍 
+
+1. Récupérez un dump des données de production (voir consignes section suivante)
+2. Importez le dans la base de recette au moyen de la commande suivante :
+
+
 
 # Autres astuces
 
