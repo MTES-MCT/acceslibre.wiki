@@ -1,5 +1,7 @@
 L'application est hébergée sur la plateforme [Scalingo](https://scalingo.com/).
 
+# Environnement de Production
+
 ## Configuration préliminaire
 
 Il faut installer l'outil en ligne de commande `scalingo`. Vous trouverez les instructions [ici](https://doc.scalingo.com/cli).
@@ -35,6 +37,8 @@ $ scalingo -a access4all env-set EMAIL_HOST_USER="<insérez la valeur ici>"
 $ scalingo -a access4all env-set EMAIL_HOST_PASSWORD="<insérez la valeur ici>"
 ```
 
+Vous pouvez alternativement fournir ou éditer ces variables d'environnement depuis [l'interface Web de Scalingo](https://my.osc-fr1.scalingo.com/), dans la section *Environment* de l'application cible.
+
 Au besoin, redémarrez le conteneur applicatif pour prendre en compte une éventuelle modification :
 
 ```
@@ -52,6 +56,23 @@ Le déploiement s'effectue au moyen de la simple commande git :
 ```
 $ git push scalingo master
 ```
+
+# Environnement de Recette
+
+La procédure de mise en place de l'environnement de recette est essentiellement similaire à celle de production. Il faut ajouter le remote git correspondant :
+
+```
+$ git remote add recette git@ssh.osc-fr1.scalingo.com:recette-access4all.git
+```
+
+Un déploiement manuel depuis votre ligne de commande locale s'effectue alors de la façon suivante :
+
+
+```
+$ git push recette master
+```
+
+# Autres astuces
 
 ## Dump manuel de la base de données de production
 
