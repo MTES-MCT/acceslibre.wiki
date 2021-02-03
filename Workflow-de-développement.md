@@ -1,5 +1,3 @@
-# Workflow de développement
-
 Une fois le sprint planning effectué et les cartes positionnées dans le backlog de sprint [sur Trello](https://trello.com/b/dNS4qAzA/acceslibre-tech) :
 
 1. Prendre une carte dans la colonne *Sprint*
