@@ -119,6 +119,11 @@ $ sudo -u postgres createdb access4all
 $ pg_restore --clean --if-exists --no-owner --no-privileges --dbname $DATABASE_URL docs/backups/20200505092251_access4all_8677.pgsql
 ```
 
+```
+# Docker
+$ docker-compose exec -T database pg_restore --clean --if-exists --no-owner --no-privileges -U access4all --dbname access4all < 20210224230000_access4all_8677.pgsql
+```
+
 Enfin, n'oubliez pas de rejouer d'éventuelles migrations non appliquées vis à vis de vos encours de développement :
 
 ```
