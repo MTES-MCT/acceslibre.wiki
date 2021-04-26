@@ -78,9 +78,14 @@ Pour que la recette soit simplifiée au maximum, l'environnement expose les donn
 Pour (ré)initialiser la base de données de recette avec les données de production, procédez comme suit 👍 
 
 1. Récupérez un dump des données de production (voir consignes section suivante)
-2. Importez le dans la base de recette au moyen de la commande suivante :
-
-
+1. Activez temporairement les connexions entrantes de la base postgres de recette depuis le dashboard addon Scalingo
+1. Importez le dans la base de recette au moyen de la commande suivante :
+    ```
+    $ pg_restore --clean --if-exists --no-owner --no-privileges --dbname \
+      "postgres://recette_acc_5380:<passwd>@recette-acc-5380.postgresql.dbs.scalingo.com:32560/recette_acc_5380?sslmode=prefer" \
+      docs/backups/20210201230000_access4all_8677.pgsql
+    ```
+1. Désactivez les connexions entrantes de la base postgres de recette depuis le dashboard addon Scalingo
 
 # Autres astuces
 
