@@ -51,10 +51,28 @@ Les instructions de mise en place et d'activation postgis sont disponibles [à c
 
 ## Déployer l'application
 
-Le déploiement s'effectue au moyen de la simple commande git :
+### Sur l'environnement de recette
+
+Le déploiement sur l'environnement de recette s'effectue automatiquement depuis master à chaque fois qu'il est mis à jour, ou alors au moyen des commandes git suivantes :
 
 ```
+$ git checkout master
+$ git pull
 $ git push scalingo master
+```
+
+### Sur l'environnement de production
+
+**Le déploiement en production s'effectue manuellement**, toujours depuis la branche `master` :
+
+```
+$ git co master
+$ git pull
+$ git co production
+$ git pull
+$ git rebase master
+$ git pull --rebase
+$ git push
 ```
 
 # Environnement de Recette
