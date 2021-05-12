@@ -6,7 +6,7 @@ Application Django dédiée à la gestion des [pages d'annuaires départementaux
 
 #### `./api`
 
-Application Django dédiées à la gestion de l'[API](https://acceslibre.beta.gouv.fr/api/).
+Application Django dédiées à la gestion de l'[API](https://acceslibre.beta.gouv.fr/api/) via [DRF](https://www.django-rest-framework.org/).
 
 #### `./bin`
 
