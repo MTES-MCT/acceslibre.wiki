@@ -18,7 +18,7 @@ Application Django dédiée à la gestion du [formulaire de contact](https://acc
 
 #### [`./core`](https://github.com/MTES-MCT/acceslibre/tree/master/core)
 
-Fichiers de configuration et librairies métier partagées.
+Fichiers de configuration (settings) et librairies métier partagées.
 
 #### [`./data`](https://github.com/MTES-MCT/acceslibre/tree/master/data)
 
@@ -26,7 +26,7 @@ Jeux de données d'initialisation.
 
 #### [`./erp`](https://github.com/MTES-MCT/acceslibre/tree/master/erp)
 
-Application Django dédiée à la gestion des ERP ; sans doute le domaine le plus vaste et volumineux du projet.
+Application Django dédiée à la gestion des ERP ; sans doute le domaine le plus vaste et volumineux du projet.
 
 #### [`./static`](https://github.com/MTES-MCT/acceslibre/tree/master/static)
 
