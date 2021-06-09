@@ -5,3 +5,6 @@ Copier le schema généré /erp/export/static/schema.json sur le repo [acceslibr
 
 ### Export OpenData
 Commande Django `./manage.py export_csv`
+
+Se rendre sur la page du dataset: https://www.data.gouv.fr/fr/admin/dataset/60a528e8b656ce01b4c0c0a6/
+Sélectionner -> Editer -> Remplacer le jeu de données
