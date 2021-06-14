@@ -12,6 +12,10 @@ Application Django dédiées à la gestion de l'[API](https://acceslibre.beta.go
 
 Scripts de maintenance et d'initialisation.
 
+#### [`./compte`](https://github.com/MTES-MCT/acceslibre/tree/master/compte)
+
+Application Django dédiée à la gestion des fonctionnalités associées au compte utilisateur.
+
 #### [`./contact`](https://github.com/MTES-MCT/acceslibre/tree/master/contact)
 
 Application Django dédiée à la gestion du [formulaire de contact](https://acceslibre.beta.gouv.fr/contact/) et des données correspondantes.
