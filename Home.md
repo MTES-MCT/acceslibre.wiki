@@ -1,1 +1,1 @@
-Welcome to the acceslibre wiki!
+La documentation technique du projet [est sur Gitbook](https://fabrique-numerique.gitbook.io/acceslibre-technique/).
